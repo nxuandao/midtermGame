@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="win32">
+      <UniqueIdentifier>{84a8ebd7-7cf0-47f6-b75e-d441df67da40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resource">
+      <UniqueIdentifier>{715254bc-d70b-4ec5-bf29-467dd3ace079}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{bb6c862e-70e9-49d9-81b7-3829a6f50471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\classes">
+      <UniqueIdentifier>{10c283f2-0a10-48fe-9bed-111677be49ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resource\sprite">
+      <UniqueIdentifier>{266ed54e-e5ac-4408-af7e-f43e4fe60784}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resource\audio">
+      <UniqueIdentifier>{e7b578db-a5ca-44b8-b1f6-e1daa61cf7da}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>win32</Filter>
+    </ClCompile>
+    <ClCompile Include="ship.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\AppDelegate.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Classes\gamePlay.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Laser.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+    <ClCompile Include="MainMenuScene.cpp">
+      <Filter>src\classes</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="main.h">
+      <Filter>win32</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\AppDelegate.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Classes\gamePlay.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+    <ClInclude Include="ship.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Laser.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+    <ClInclude Include="MainMenuScene.h">
+      <Filter>src\classes</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="game.rc">
+      <Filter>resource</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\game.ico" />
+    <Image Include="..\Resources\sprite\enemy-big.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\enemy-medium.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\enemy-small.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\explosion.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\laser-bolts.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\power-up.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\ship.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\sprite.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile001.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile002.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile003.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile004.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile005.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile006.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile007.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile008.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile009.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\tile0010.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="sprite\background.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="sprite\background.jpg">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="sprite\lazer.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\enemy.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="C:\Users\Admin\Downloads\ezgif-split (2)\enemy01.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="C:\Users\Admin\Downloads\ezgif-split (2)\enemy02.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\sound_off.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+    <Image Include="..\Resources\sprite\sound_on.png">
+      <Filter>resource\sprite</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Resources\sprite\Sprite.plist">
+      <Filter>resource\sprite</Filter>
+    </None>
+    <None Include="..\Resources\sprite\enemy.plist">
+      <Filter>resource\sprite</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="..\Resources\audio\menu_bgm.mp3">
+      <Filter>resource\audio</Filter>
+    </Media>
+    <Media Include="..\Resources\audio\laser.mp3">
+      <Filter>resource\audio</Filter>
+    </Media>
+    <Media Include="..\Resources\audio\touching.mp3">
+      <Filter>resource\audio</Filter>
+    </Media>
+    <Media Include="..\Resources\audio\game-over.mp3">
+      <Filter>resource\audio</Filter>
+    </Media>
+    <Media Include="..\Resources\audio\win.mp3">
+      <Filter>resource\audio</Filter>
+    </Media>
+  </ItemGroup>
+</Project>
